@@ -1,7 +1,7 @@
 The purpose of this project is to enable the effective scheduling of leadership opportunities in an F3 region.  F3 exists in order to "plant, grow and serve small workout groups for men for the invigoration of male community leadership".  One of the primary means to unlock a man's potential to exhibit leadership is to give him opportunities to do so on a regular basis.  We feel strongly that this is not about volunteering (although that is a good thing), but actually being asked or even forced to lead shows a man what he is capable of when he is responsible for the outcome. 
 
 This project will strive to capture and manage the following information:
-* Regional Information
+* [Regional Information](https://github.com/vinsonizer/f3-scheduler/wiki/Region-Information)
 * A List of Sites (AO's) and their specific details that will facilitate management
 * A collection of members (Pax) that are candidates for leadership opportunities
 * A collection of scheduled workouts at sites with assignments
