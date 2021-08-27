@@ -14,6 +14,8 @@ An Assignment should be editable with standard "CRUD" operations supported.  Thi
 ### Notifications
 The PAX assigned to Q an Assignment should be notified by email that the assignment has been made.  The PAX should be able to accept or reject the assignment, which should notify the Site Q that the request has been acknowledged via email.
 
+There should also be a scheduled notification option to remind Q's that they are scheduled to workout a configured number of days before the actual event.
+
 ### Preventing Double Booking
 When creating an Assignment, the system should check to ensure that the same Q is not scheduled to lead two different assignments that occur at the same time.
 
