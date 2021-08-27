@@ -8,6 +8,8 @@ A Site Q is a member of a local region who has been selected by his peers to man
 
 # Key Aspects of an AO
  * Name (e.g. Sweep the Leg)
+ * Region (reference to a Region)
  * GPS Coordinates (e.g. 35.040524,-80.98319)
+ * Type (e.g. Bootcamp)
  * Schedule (e.g. Mondays, 0515-0600)
  * Site Q (Reference to a member)
