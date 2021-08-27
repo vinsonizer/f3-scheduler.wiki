@@ -1,5 +1,5 @@
 # Assignment
-An Assignment is a scheduled leadership opportunity for one of the [Pax](https://github.com/vinsonizer/f3-scheduler/wiki/Pax) to lead an F3 Workout.  This is called "being the Q" or "Qing".  While Assignments can be filled by volunteering, there is merit in Assigning [Pax](https://github.com/vinsonizer/f3-scheduler/wiki/Pax) to Q to push those who may not volunteer into leadership positions.  It is a key way to show a man that he is able to lead when given the opportunity to be responsible for the outcome.
+An Assignment is a scheduled leadership opportunity for one of the [Pax](Pax) to lead an F3 Workout.  This is called "being the Q" or "Qing".  While Assignments can be filled by volunteering, there is merit in Assigning [Pax](Pax) to Q to push those who may not volunteer into leadership positions.  It is a key way to show a man that he is able to lead when given the opportunity to be responsible for the outcome.
 
 ## Key attributes of Assignment
  * AO (reference to an AO in a Region)
