@@ -4,7 +4,7 @@ This project will strive to capture and manage the following information:
 * [Regional Information](https://github.com/vinsonizer/f3-scheduler/wiki/Region-Information)
 * A List of [Sites (AO's)](https://github.com/vinsonizer/f3-scheduler/wiki/AOs) and their specific details that will facilitate management
 * A collection of [members (Pax)](https://github.com/vinsonizer/f3-scheduler/wiki/Pax) that are candidates for leadership opportunities
-* A collection of scheduled workouts at sites with [assignments](/Assignment)
+* A collection of scheduled workouts at sites with [assignments](Assignment)
 
 The intent is to allow for the following key capabilities:
 * Registration of all relevant information for a region and its sites
