@@ -2,7 +2,7 @@ The purpose of this project is to enable the effective scheduling of leadership 
 
 This project will strive to capture and manage the following information:
 * [Regional Information](https://github.com/vinsonizer/f3-scheduler/wiki/Region-Information)
-* [A List of Sites (AO's) and their specific details that will facilitate management](https://github.com/vinsonizer/f3-scheduler/wiki/AOs)
+* A List of [Sites (AO's)](https://github.com/vinsonizer/f3-scheduler/wiki/AOs) and their specific details that will facilitate management
 * A collection of members (Pax) that are candidates for leadership opportunities
 * A collection of scheduled workouts at sites with assignments
 
