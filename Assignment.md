@@ -8,7 +8,6 @@ An Assignment is a scheduled leadership opportunity for one of the [Pax](Pax) to
 
 ## Key capabilities for assignments
 
-
 ### Standard Edits
 An Assignment should be editable with standard "CRUD" operations supported.  This should also be an "authorized operation" for the Site Q.  There would also need to be "super-admin" access in case there are issues with the regional authorization or access.
 
