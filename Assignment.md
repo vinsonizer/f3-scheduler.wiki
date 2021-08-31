@@ -32,9 +32,13 @@ As a Site Q, I would like to see stats on PAX so that I can ensure I am giving a
 
 As a Site Q, I would like to easily be able to browse both history and up coming assignments to ensure that I have a diverse rotation and am creating opportunities for all men to lead.
 
+As a Site Q, when selecting a PAX to lead, I would like to see the recent and upcoming Q schedule of the PAX as well as the last time they Q'ed at my AO.
+
 As a PAX, I would like to be notified of assignments so that I can prepare for leading my workouts in advance.
 
 As a PAX, I would like to have a custom calendar I can subscribe to that will show all my assignments.
+
+As a PAX, I would like to be able to set unavailable dates to block scheduling during certain times.
 
 As an IT Comz Q, I would like to be able to pull information about up coming assignments to share in various channels (e.g. Slack, Twitter, etc.)
 
