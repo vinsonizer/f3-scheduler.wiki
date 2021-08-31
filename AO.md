@@ -17,3 +17,9 @@ A Site Q is a member of a local region who has been selected by his peers to man
 
 ### Standard Edits
 An AO should be editable with standard "CRUD" operations supported.  This should also be an "authorized operation".  For example, the SLT associated with Comz are able to edit as needed, but no one else in the region.  There would also need to be "super-admin" access in case there are issues with the AO authorization or access.
+
+## Use Cases
+
+As a Site Q, I would like to keep my site up to date so that PAX can find info about my AO and attend on the right schedule.
+
+As a Site Q, I would like to be able to make my contact information available along with my Site so that I can answer any questions PAX may have about the location.

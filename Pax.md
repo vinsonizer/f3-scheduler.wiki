@@ -12,3 +12,12 @@ A member of a region in F3 Nation is called "Pax".  While technically plural, "P
 
 ### Standard Edits
 Pax should be editable with standard "CRUD" operations supported.  This should also be an "authorized operation".  The actual Pax should always be able to edit their own information.  There would also need to be "super-admin" access in case there are issues with the Pax Authorization or access.
+
+### PAX Stats
+There could also be value in gathering information on posting from PAX.  This could be used for both gamification in the region or across regions, but also to give visibility for more leadership opportunities (e.g. Q'ing elsewhere or even recommendations for Site Q material).
+
+## Use Cases
+
+As a PAX, I would like to be able to keep my information up to date so that i can be contacted for leadership opportunities.
+
+As a PAX, I would like to track statistics and trends on where I've posted (advanced UC).
