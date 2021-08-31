@@ -21,3 +21,5 @@ There could also be value in gathering information on posting from PAX.  This co
 As a PAX, I would like to be able to keep my information up to date so that i can be contacted for leadership opportunities.
 
 As a PAX, I would like to track statistics and trends on where I've posted (advanced UC).
+
+As a Comz Q, I would like to be able to capture FNG information and save it for future scheduling.

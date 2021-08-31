@@ -37,3 +37,5 @@ As a PAX, I would like to be notified of assignments so that I can prepare for l
 As a PAX, I would like to have a custom calendar I can subscribe to that will show all my assignments.
 
 As an IT Comz Q, I would like to be able to pull information about up coming assignments to share in various channels (e.g. Slack, Twitter, etc.)
+
+As a Site Q, I would like to be able to schedule other notifications or reminders to encourage the capture of attendance as well as the recording of Backblasts right after a workout is completed.

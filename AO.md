@@ -23,3 +23,5 @@ An AO should be editable with standard "CRUD" operations supported.  This should
 As a Site Q, I would like to keep my site up to date so that PAX can find info about my AO and attend on the right schedule.
 
 As a Site Q, I would like to be able to make my contact information available along with my Site so that I can answer any questions PAX may have about the location.
+
+As a Site Q, I would like to be able to capture attendance on a particular assignment level and view statistics over time to assess the health of my site.
